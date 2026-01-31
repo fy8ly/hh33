@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>هدية بسيطة لإيلاڤ</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(45deg, #ff69b4, #ffb6c1); /* خلفية وردية متدرجة */
+            color: white; /* خط أبيض */
+            text-align: center;
+            padding: 20px;
+            margin: 0;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.1); /* خلفية شفافة قليلاً */
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.2);
+        }
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+        .stickers {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            margin: 20px 0;
+        }
+        .stickers img {
+            width: 150px;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.3);
+        }
+        .buttons {
+            margin: 20px 0;
+        }
+        button {
+            background: #ff1493; /* وردي فاتح */
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.2em;
+            border-radius: 10px;
+            cursor: pointer;
+            margin: 10px;
+            transition: background 0.3s;
+        }
+        button:hover {
+            background: #ff69b4;
+        }
+        .message {
+            font-size: 1.5em;
+            margin: 20px 0;
+            display: none; /* مخفي افتراضياً */
+            animation: fadeIn 1s;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        .instagram {
+            margin: 20px 0;
+        }
+        .instagram a {
+            color: white;
+            text-decoration: none;
+            font-size: 1.2em;
+            background: #e1306c; /* لون إنستغرام */
+            padding: 10px 20px;
+            border-radius: 10px;
+            display: inline-block;
+        }
+        .instagram a:hover {
+            background: #c13584;
+        }
+        .footer {
+            margin-top: 40px;
+            font-size: 0.9em;
+            opacity: 0.8;
+        }
+        .hearts {
+            font-size: 2em;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎉 تهنئة خاصة ايلافي العشق! 🎉</h1>
+        <p>أنتِ أجمل هدية في حياتي، اني اعشقج يا احلا صديقة! 💖</p>
+        
+        <!-- الملصقات من Imgur -->
+        <div class="stickers">
+            <img src="c:\Users\HP\Downloads\me & her fr💗.jpg" alt="ملصق 1"> <!-- استبدل برابط حقيقي من الألبوم -->
+            <img src="c:\Users\HP\Downloads\Perfect Valentines For Him Surprise Boyfriend Cute Idea Gift Sticker.jpg" alt="ملصق 2"> <!-- استبدل برابط حقيقي -->
+            <img src="c:\Users\HP\Downloads\download.jpg" alt="ملصق 3"> <!-- استبدل برابط حقيقي -->
+            <!-- أضف المزيد حسب عدد الملصقات في الألبوم -->
+        </div>
+        
+        <!-- رسالة رومانسية إضافية -->
+        <div class="hearts">❤️💕💖💗💓</div>
+        <p>كل يوم وياج يعادل سنين بالجنة اتمنى انو دوم وياي و ومتوعلين مني. </p>
+        
+       
+        
+        <!-- الأزرار التفاعلية -->
+        <div class="buttons">
+            <button id="loveBtn">إيلاڤ تحب محمد</button>
+            <button id="hateBtn">إيلاڤ تكره محمد</button>
+        </div>
+        
+        <!-- الرسائل المخفية -->
+        <div id="message1" class="message">يوووووووو وأنا هم أحبججج! </div>
+        <div id="message2" class="message">أنا أحبججججج يا حيوانه ! 😂❤️</div>
+        
+        <!-- الحقوق -->
+        <div class="footer">
+            تمت البرمجة بواسطة دينتور @9ynm © 2023
+        </div>
+    </div>
+
+    <script>
+        // JavaScript للأزرار
+        document.getElementById('loveBtn').addEventListener('click', function() {
+            hideAllMessages();
+            document.getElementById('message1').style.display = 'block';
+        });
+        
+        document.getElementById('hateBtn').addEventListener('click', function() {
+            hideAllMessages();
+            document.getElementById('message2').style.display = 'block';
+        });
+        
+        function hideAllMessages() {
+            document.getElementById('message1').style.display = 'none';
+            document.getElementById('message2').style.display = 'none';
+        }
+    </script>
+</body>
+</html>
